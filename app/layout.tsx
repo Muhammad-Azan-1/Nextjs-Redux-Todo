@@ -1,5 +1,4 @@
 import "./globals.css";
-import StoreProvider from "@/Components/StoreProvider/StoreProvider";
 
 export default function RootLayout({
   children,
@@ -8,11 +7,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-      >
-     <StoreProvider>
+      <body>
       {children}
-     </StoreProvider>
       </body>
     </html>
   );

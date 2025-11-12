@@ -1,8 +1,5 @@
-
-
 // components
-import AddToCart  from "@/Components/AddToCart/AddToCart";
-import AllTodos from "@/Components/AllTodos/AllTodos";
+import TodoContainer from "@/Components/TodoContainer/TodoContainer";
 
 // others
 import Image from "next/image";
@@ -18,13 +15,7 @@ export default function Home() {
     <Image src={'/to-do-list.png'} alt="Todo Image" width={80} height={80}/>
     </div>
 
-    <div className="w-full mt-10">
-      <AddToCart/>
-    </div>
-
-    <div className="w-full mt-5">
-    <AllTodos/>
-    </div>
+    <TodoContainer />
     
    </div>
 

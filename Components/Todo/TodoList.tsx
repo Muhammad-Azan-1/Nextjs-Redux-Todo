@@ -1,9 +1,8 @@
-"use client";
 import { useTodos } from "@/hooks/useTodos";
 import { memo } from "react";
-import { TodoItem } from "./TodoItem";
+import  TodoItem  from "./TodoItem";
 
-export const TodoList = memo(() => {
+ const TodoList = () => {
   const { todo, errorMsg, editTodo, setEditTodo, handleTodo, handleDelete, handleEdit, dispatch, setTodoError } = useTodos();
 
   return (
@@ -31,6 +30,8 @@ export const TodoList = memo(() => {
       </div>
     </>
   );
-});
+}
 
-TodoList.displayName = 'TodoList';
+export default memo(TodoList)
+
+

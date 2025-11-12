@@ -1,8 +1,6 @@
 import React, {memo} from 'react'
 import { InputProps } from '@/app/types/todo';
 
-
-
 const Input = ({setInput , input} : InputProps) => {
 
   return (

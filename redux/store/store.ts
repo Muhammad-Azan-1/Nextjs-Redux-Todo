@@ -1,9 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
 import rootReducer from '@/redux/reducers/rootReducer'
-import { ST } from "next/dist/shared/lib/utils";
+import { createWrapper } from "next-redux-wrapper";
 
 const Store = configureStore({
     reducer : rootReducer
 })
 
 export default Store
+
+
+

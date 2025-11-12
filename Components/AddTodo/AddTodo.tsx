@@ -1,4 +1,3 @@
-'use client'
 //components
 import Input from "../Input/Input";
 import Button from "../Button/Button";
@@ -8,10 +7,8 @@ import {memo , useState} from "react";
 
 
 
-const AddToCart = () => {
+const AddTodo = () => {
     const [input , setInput] = useState('')
-
-    
   return (
  <>
     <div className='w-full rounded-4xl flex bg-bg-input justify-center relative'>
@@ -23,4 +20,4 @@ const AddToCart = () => {
 }
 
 
-export default memo(AddToCart)
+export default memo(AddTodo)

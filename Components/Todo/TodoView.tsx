@@ -1,4 +1,3 @@
-"use client";
 import { TodoItem as TodoItemType } from "@/app/types/todo";
 import { memo } from "react";
 
@@ -7,8 +6,7 @@ interface TodoViewProps {
   handleTodo: (id: string) => void;
 }
 
-export const 
-TodoView = memo(({ item, handleTodo }: TodoViewProps) => {
+const TodoView = ({ item, handleTodo }: TodoViewProps) => {
   return (
     <div className="w-auto flex items-center gap-x-3 pl-2 py-5">
       <input
@@ -28,6 +26,9 @@ TodoView = memo(({ item, handleTodo }: TodoViewProps) => {
       </p>
     </div>
   );
-});
+}
 
-TodoView.displayName = 'TodoView';
+
+
+
+export default memo(TodoView)

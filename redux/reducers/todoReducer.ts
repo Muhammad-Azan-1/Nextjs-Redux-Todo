@@ -1,11 +1,10 @@
 import { createSlice , nanoid } from "@reduxjs/toolkit";
-import { TodoItem, TodoState } from "@/app/types/todo";
-import { act } from "react";
-import { todo } from "node:test";
+import { TodoState } from "@/app/types/todo";
 
 // this function will run whe ever the page re-fresh
 
 const loadInitialTodo = () =>{
+    if(typeof window != 'undefined'){
     let todoItems = sessionStorage.getItem("Todos")
 
 
@@ -16,6 +15,7 @@ const loadInitialTodo = () =>{
    } catch (error) {
    console.error("Failed to load todos from storage:", error);
    }
+}
 
    return []
 }

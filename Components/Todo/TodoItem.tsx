@@ -1,9 +1,8 @@
-"use client";
 import { TodoItem as TodoItemType } from "@/app/types/todo";
 import { FaEdit, FaTrash, FaCheck, FaTimes } from "react-icons/fa";
 import { memo } from "react";
-import { TodoView } from "./TodoView";
-import { TodoEdit } from "./TodoEdit";
+import TodoView  from "./TodoView";
+import  TodoEdit  from "./TodoEdit";
 
 interface TodoItemProps {
   item: TodoItemType;
@@ -16,7 +15,7 @@ interface TodoItemProps {
   setTodoError: Function;
 }
 
-export const TodoItem = memo(
+const TodoItem =
   ({
     item,
     editTodo,
@@ -50,11 +49,13 @@ export const TodoItem = memo(
                 onClick={() => handleEdit(editTodo)}
                 fontSize={22}
                 color={"#70e000"}
+                className="cursor-pointer"
               />
               <FaTimes
                 onClick={() => handleEdit("")}
                 fontSize={22}
                 color={"#c1121f"}
+                className="cursor-pointer"
               />
             </>
           ) : (
@@ -81,6 +82,7 @@ export const TodoItem = memo(
       </div>
     );
   }
-);
 
-TodoItem.displayName = 'TodoItem';
+
+
+export default memo(TodoItem)
