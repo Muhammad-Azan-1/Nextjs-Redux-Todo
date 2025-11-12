@@ -1,0 +1,12 @@
+[debug] [2025-11-12T00:11:13.075Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T00:11:13.077Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-12T00:11:13.082Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T00:11:13.082Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-12T00:11:13.092Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T00:11:13.093Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-12T00:11:13.093Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T00:11:13.093Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-12T00:11:13.095Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T00:11:13.095Z] > authorizing via signed-in user (azan96593@gmail.com)
+[debug] [2025-11-12T00:11:13.095Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T00:11:13.095Z] > authorizing via signed-in user (azan96593@gmail.com)
